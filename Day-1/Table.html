@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+</head>
+<body>
+    <center>
+        <h2><i>
+            Constructed a table by using table attributes
+        </i></h2>
+    <table border="1" style="text-align: center;" width="1000" >
+
+        <colgroup>
+            <col span="1"  >
+            <col span="2" style="background-color: rgb(235, 183, 125);">
+            <col span="2" style="background-color: rgb(236, 199, 149);">
+            <col span="2" style="background-color: rgb(175, 229, 229);" >   
+        </colgroup>
+        
+        <thead>
+        <tr>
+        <th>Course Image</th>
+        <th>Course Name</th>
+        <th>Course Code</th>
+        <th>Faculty Name</th>
+        <th>Mode(Online/Offline)</th>
+        <th>Duration</th>
+        <th>Fees</th>
+        
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            
+            <td> <img src="C:\Users\cse lab1\Desktop\DailyTasks\Images\java-logo.png" height="70px" width="70px" alt="javapic"></td>
+            <td>Java FullStack</td>
+            <td>JFS</td>
+            <td>Bhavani Nindrakollu</td>
+            <td rowspan="3" style="background-color: rgb(238, 180, 92);">Offline</td>
+            <td rowspan="2">6 months</td>
+            <td>50k</td>
+        </tr>
+
+        <tr>
+            <td> <img src="C:\Users\cse lab1\Desktop\DailyTasks\Images\python.png" height="70px" width="70px" alt="pythonpic"></td>
+            <td>Python FullStack</td>
+            <td>PFS</td>
+            <td rowspan="3">Ashok</td>
+            <td>45k</td>
+        </tr>
+
+        <tr>
+            <td> <img src="C:\Users\cse lab1\Desktop\DailyTasks\Images\mern.png" height="70px" width="70px" alt="mernpic"></td>
+            <td>Mern Stack</td>
+            <td>MS</td>
+            <td>7 months</td>
+            <td>40k</td>
+        </tr>
+
+        <tr>
+            <td> <img src="C:\Users\cse lab1\Desktop\DailyTasks\Images\net.png" height="70px" width="70px" alt=".netpic"></td>
+            <td>.net</td>
+            <td>NET</td>
+            <td rowspan="3" style="background-color: goldenrod;">Online</td>
+            <td rowspan="3">8 months</td>
+            <td rowspan="2">70k</td>
+        </tr>
+
+        <tr>
+            <td> <img src="C:\Users\cse lab1\Desktop\DailyTasks\Images\science-report.png" height="70px" width="70px" alt="datasciencepic"></td>
+            <td>Data Science</td>
+            <td>DS</td>
+            <td>Vijaya Lakshmi</td>
+        </tr>
+
+        <tr>
+            <td> <img src="C:\Users\cse lab1\Desktop\DailyTasks\Images\c-.png" height="70px" width="70px" alt="C languagepic"></td>
+            <td>C language</td>
+            <td>C</td>
+            <td>Venkateswara Rao</td>
+            <td>20k</td>
+        </tr>
+        </tbody>
+        <tfoot><tr>
+            <td colspan="7" style="background-color: rgb(206, 148, 148);">Total available courses are 6 </td>
+            </tr>
+        </tfoot>
+     </table>
+    </center>
+</body>
+</html>
